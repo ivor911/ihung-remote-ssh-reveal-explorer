@@ -115,9 +115,13 @@ Or with UNC:
 2. Select **Remote-SSH Reveal in File Explorer**.
 3. Windows File Explorer opens with the expected location (directory inside the folder, file selected in the parent folder).
 
+## Install in VS Code
+
+In VS Code on Windows, open **Extensions** (`Ctrl+Shift+X`), search for `@id:ivor911.ihung-remote-ssh-reveal-explorer`, and select **Install** in the Local section.
+
 ## Install from VSIX
 
-This fork is not published on the VS Code Marketplace. Download a `.vsix` from [GitHub Releases](https://github.com/ivor911/ihung-remote-ssh-reveal-explorer/releases) and install on the **Local** IDE (see [Install on Local (not Remote)](#install-on-local-not-remote)):
+For manual installation, download a `.vsix` from [GitHub Releases](https://github.com/ivor911/ihung-remote-ssh-reveal-explorer/releases) or build it from source. In your **Local** IDE, choose **Extensions → … → Install from VSIX…**, or run the following command for Cursor:
 
 ```cmd
 cursor --install-extension path\to\ihung-remote-ssh-reveal-explorer-1.2.6.vsix
